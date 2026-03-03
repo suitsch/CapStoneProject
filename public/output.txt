@@ -1,0 +1,31 @@
+THIS FILE DOES NOTHING ITMWAS APART OF AN OLD PROTOTYPE THEN WAS JUST USED FOR NOTES
+
+add a way to end the session
+want def-model to save a model object on the lisp side 
+write a defclass in lisp that keeps track of models for now
+make a bash command to start everything 
+video capture
+IMPORTANT: fix the styling for every state (make nodes not transparent)
+(defparameter model1 (model))
+
+;; REPL CALLS
+
+(simulation) ;; -> Launch new simulation in web app window
+(defparameter sim1 (simulation)) ;; launch new simulation and bind to sim1
+(defparameter sim2 (simulation)) ;; launch new simulation and bind to sim2
+(defparameter sim3 (simulation)) ;; launch new simulation and bind to sim3
+
+;; CODE - Loaded (simulation.lisp)
+
+(defclass simulation
+    ((uuid  :initarg :uuid                          ;; unique identifier
+            :accessor uuid
+            :initform (new-session-id)))) 
+
+(defun new-session-id ()
+    ;; hit the server and ask for new id to referance session
+    )
+
+
+(setf model1 (model))
+

@@ -1,0 +1,56 @@
+/* Full-page wrapper */
+.pageWrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 1000;
+  }
+  
+  /* Container styling */
+  .container {
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Shared image styling */
+  .homeImage {
+    width: 450px;          /* <-- adjust imgae size */
+    height: auto;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* Button container */
+  .buttonContainer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  
+  /* Buttons */
+  .sessionButton {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #f0f0f0;
+    color: #000;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease;
+  }
+  
+  .sessionButton:hover {
+    box-shadow: 0 0 15px rgba(0, 0, 255, 1),
+                0 0 30px rgba(153, 2, 145, 0.8);
+  }
+  

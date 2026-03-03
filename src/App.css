@@ -1,0 +1,41 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* App container layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Graph area fills remaining space */
+.graph-area {
+  flex: 1;
+  position: relative;
+}
+
+/* Graph canvas */
+.graph-canvas {
+  display: block;
+  background-color: white;
+}
+
+/* Control panel buttons */
+.control-panel {
+  position: fixed;       /* float relative to viewport */
+  bottom: 10px;          /* 10px from bottom */
+  left: 10px;            /* 10px from left */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 1000;         /* on top of other elements */
+}
+
+.control-panel button {
+  padding: 5px 10px;
+  font-size: 14px;
+  cursor: pointer;
+}

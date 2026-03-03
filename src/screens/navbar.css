@@ -1,0 +1,59 @@
+/* Navbar container */
+nav {
+    background-color: #000;
+    height: 9vh;
+    display: flex;                  /* horizontal row */
+    justify-content: space-between; /* logo left, hamburger right */
+    align-items: center;            /* vertical centering */
+    padding: 0 15px;                /* spacing on left/right */
+    position: relative; /* needed for dropdown positioning */
+}
+
+/* Logo (left side) */
+.logo img {
+    height: 6vh;
+    margin: 0; /* reset margins for clean alignment */
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+/* Hamburger menu (right side) */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 4vh;      /* width relative to viewport height */
+  height: 3vh;     /* taller icon for visibility */
+  cursor: pointer;
+  padding: 0.5vh;  /* gives a little breathing room */
+  z-index: 10;
+}
+
+.hamburger span {
+  display: block;
+  height: 0.5vh;   /* thicker lines, scales with navbar */
+  background: white;
+  border-radius: 2px;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: 9vh; /* just below navbar */
+  right: 15px;
+  background: #fff;   /* white background */
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  padding: 0.5rem 1rem;
+}
+
+.dropdown-menu a {
+  color: #000;       /* text black */
+  text-decoration: none;
+  display: block;
+  padding: 0.5rem 0;
+}
+
+.dropdown-menu a:hover {
+  background-color: #f0f0f0;
+}
